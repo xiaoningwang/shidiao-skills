@@ -1,4 +1,4 @@
 interface:
-  display_name: "市调选题与开题"
-  short_description: "结合书稿和当届要求，形成对象明确、证据可得、能够落地的选题方案"
-  default_prompt: "请使用 $shidiao-topic-selection，结合我的项目材料与当届市调规则，完成市调选题与开题。"
+  display_name: "市调大赛选题与开题"
+  short_description: "比较候选选题与调查渠道，识别总体错位和企业命题遗漏项"
+  default_prompt: "请使用 $shidiao-topic-selection，比较我们现有的两个选题，指出样本覆盖和决策用途上最需要补证的地方。"

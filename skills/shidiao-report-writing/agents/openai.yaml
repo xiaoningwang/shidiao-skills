@@ -1,4 +1,4 @@
 interface:
-  display_name: "市调报告撰写与答辩"
-  short_description: "围绕研究问题组织真实发现、结论与行动建议，并核对报告和答辩材料"
-  default_prompt: "请使用 $shidiao-report-writing，结合我的项目材料与当届市调规则，完成市调报告撰写与答辩。"
+  display_name: "市调报告与答辩"
+  short_description: "对照团队结果核查关键表述、行动建议与证据，模拟答辩追问"
+  default_prompt: "请使用 $shidiao-report-writing，按原有结果检查报告中的过度推断，并围绕证据薄弱处模拟答辩追问。"

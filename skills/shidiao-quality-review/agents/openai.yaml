@@ -1,4 +1,4 @@
 interface:
-  display_name: "市调注意事项与质量审查"
-  short_description: "按阶段检查规则、过程证据、数据质量与提交材料，给出具体修复动作"
-  default_prompt: "请使用 $shidiao-quality-review，结合我的项目材料与当届市调规则，完成市调注意事项与质量审查。"
+  display_name: "市调大赛提交审查"
+  short_description: "按组别和阶段审查报告、匿名与人工智能记录，逐项给出验收办法"
+  default_prompt: "请使用 $shidiao-quality-review，按适用组别和阶段检查我的报告与答辩材料，列出优先修复项和验收证据。"
