@@ -1,0 +1,4 @@
+interface:
+  display_name: "市调大赛助手"
+  short_description: "从选题与分析方法到报告答辩和提交审查，沿用同一份项目证据"
+  default_prompt: "请使用 $shidiao-assistant，结合现有材料判断项目进度，找出最影响参赛质量的问题，并给出具体改进办法。"

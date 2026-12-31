@@ -1,4 +1,0 @@
-interface:
-  display_name: "市调大赛提交审查"
-  short_description: "按组别和阶段审查报告、匿名与人工智能记录，逐项给出验收办法"
-  default_prompt: "请使用 $shidiao-quality-review，按适用组别和阶段检查我的报告与答辩材料，列出优先修复项和验收证据。"

@@ -1,4 +1,0 @@
-interface:
-  display_name: "市调报告与答辩"
-  short_description: "对照团队结果核查关键表述、行动建议与证据，模拟答辩追问"
-  default_prompt: "请使用 $shidiao-report-writing，按原有结果检查报告中的过度推断，并围绕证据薄弱处模拟答辩追问。"

@@ -1,4 +1,0 @@
-interface:
-  display_name: "市调分析方法与验证"
-  short_description: "根据问卷与数据条件检查分母、方法前提、验证步骤和解释范围"
-  default_prompt: "请使用 $shidiao-analysis-methods，检查团队自拟分析预案的变量口径、模型前提与可行替代方案。"

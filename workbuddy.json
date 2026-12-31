@@ -1,70 +1,18 @@
 {
   "version": "1.0.0",
-  "author": "xiaoningwang",
-  "skills": {
-    "shidiao-topic-selection": {
-      "display_name": "市调大赛选题与开题",
-      "display_name_en": "Survey Topic Review",
-      "description_zh": "比较候选题的价值和可行性，检查样本能否覆盖目标人群，找出开题草案与企业命题之间的缺口。",
-      "description_en": "Compare research topics, match the target population to recruitment channels, and check a proposal against a sponsor brief.",
-      "examples_zh": [
-        "我们只能在三家社区食堂招募，能研究全市老人不去食堂的原因吗？",
-        "帮我比较校园咖啡的复购意愿和实际复购两个选题。",
-        "对照企业题目和开题草案，找出漏答的问题。"
-      ],
-      "examples_en": [
-        "Can we study why older residents avoid community canteens if we only recruit inside three canteens?",
-        "Compare two campus coffee topics, repurchase intention and actual repeat purchases.",
-        "Check our proposal against the sponsor brief for unanswered questions."
-      ]
-    },
-    "shidiao-analysis-methods": {
-      "display_name": "市调分析方法与验证",
-      "display_name_en": "Survey Analysis Methods",
-      "description_zh": "根据研究问题选择统计或质性方法，核对跳题、分母和模型前提。给出证据不足时的替代方法与解释边界。",
-      "description_en": "Choose quantitative or qualitative methods, check skip logic and denominators, and identify what the available evidence can support.",
-      "examples_zh": [
-        "这份数据字典里只有购买意愿，能研究真实复购吗？",
-        "问卷有跳题和漏答，讲讲如何核对分母。",
-        "团队想用回归解释门店差异，哪些前提需要先检查？"
-      ],
-      "examples_en": [
-        "Our survey only measures intent. Can we study actual repeat purchases?",
-        "How should we distinguish skipped questions from missing responses?",
-        "Which assumptions should our team check before comparing stores by regression?"
-      ]
-    },
-    "shidiao-report-writing": {
-      "display_name": "市调报告与答辩",
-      "display_name_en": "Survey Reports and Defense",
-      "description_zh": "对照团队已有结果修改市调报告，指出数字、措辞和建议之间的矛盾。结合真实材料模拟评委追问。",
-      "description_en": "Connect claims and recommendations to the team's results, tighten report wording, and rehearse questions about the evidence.",
-      "examples_zh": [
-        "只改这段结果，标出哪些词把相关写成了因果。",
-        "请对照表 2，找出摘要中证据不足的句子。",
-        "扮演评委，每次追问一个与抽样有关的问题。"
-      ],
-      "examples_en": [
-        "Edit just this paragraph and flag words that turn association into causation.",
-        "Check the abstract against Table 2 for unsupported claims.",
-        "Act as a judge and ask one sampling question at a time."
-      ]
-    },
-    "shidiao-quality-review": {
-      "display_name": "市调大赛提交审查",
-      "display_name_en": "Survey Submission Review",
-      "description_zh": "按届次、组别和赛段核对页数、匿名、AI 附录与提交材料。追踪报告和答辩稿中的数字差异，列出修复顺序。",
-      "description_en": "Check page limits, anonymity, AI disclosures, and submission materials. Trace conflicting figures across the report and slides.",
-      "examples_zh": [
-        "第十七届本科组报告有 64 页正文和 3 页目录，能提交吗？",
-        "报告写 120/200，答辩稿写 120/240，请列出核查顺序。",
-        "检查这份匿名稿和 AI 使用记录，哪些问题会影响提交？"
-      ],
-      "examples_en": [
-        "Our undergraduate report for the 17th competition has 64 body pages and a 3-page contents section. Does it fit?",
-        "The report says 120/200 and the slides say 120/240. What should we check first?",
-        "Review our anonymized draft and AI log for submission risks."
-      ]
-    }
-  }
+  "author": "抽样调查之家",
+  "display_name": "市调大赛助手",
+  "display_name_en": "Market Survey Competition Assistant",
+  "description_zh": "从选题、分析方法到报告答辩和提交审查，沿用同一份项目材料。帮你发现样本覆盖、指标口径和结论中的问题，按组别核对参赛要求。",
+  "description_en": "Review a market survey project from topic selection and analysis methods to report editing, defense practice and submission checks. Track claims back to the same evidence throughout.",
+  "examples_zh": [
+    "只能在三家社区食堂招募，能研究全市老人不去食堂的原因吗？",
+    "问卷只问复购意愿，报告却写成复购率。请检查题项、分母和结论。",
+    "我们是本科组，请检查报告、答辩稿和 AI 附录，再模拟评委追问。"
+  ],
+  "examples_en": [
+    "Can a survey in three canteens explain why older residents across the city avoid them?",
+    "Our survey asks about intent, but the report claims a repeat purchase rate. Check the item, denominator and claim.",
+    "Check our undergraduate report, slides and AI appendix, then rehearse questions from the judges."
+  ]
 }
